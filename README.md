@@ -1,16 +1,67 @@
 # NATube
 
-**Reklamsız YouTube izleme uygulaması** — Android için.
+**Reklamsız YouTube izleme uygulaması** — Android ve iPhone için.
 
-Bu depo NATube'un sürümlerini ve otomatik güncelleme kanalını barındırır. Telefondaki uygulama yeni
-sürümleri buradan kendisi bulur (Ayarlar → Güncelleme). İlk kurulum için [Sürümler](../../releases/latest)
-sayfasındaki en son `.apk` dosyasını indirip açın.
+Bu depo NATube'un sürümlerini ve otomatik güncelleme kanalını barındırır. Android'deki uygulama yeni
+sürümleri buradan kendisi bulur (Ayarlar → Güncelleme).
+
+- **Android:** [Sürümler](../../releases/latest) sayfasındaki `NATube-x.y.z.apk` dosyasını indirip açın.
+- **iPhone:** aynı sayfadaki `NATube-x.y.z.ipa` dosyası. Kurulum aşağıda anlatılıyor.
 
 ## Özellikler
 
 - **İki mod:** Hesapsız mod (abonelikler, beğeniler, geçmiş yalnızca telefonda; hiçbir hesaba yazılmaz) ve
   hesaplı mod (YouTube hesabınla giriş: kendi önerilerin, aboneliklerin, geçmişin, beğenilerin, listelerin).
-  Mod üst köşedeki düğmeden değiştirilir.
-- **Reklamsız izleme**, arka planda ve kilit ekranında çalma (her biri ayrı ayardan açılıp kapatılır).
-- **Ayrıntılı indirme paneli:** her biçimin çözünürlüğü, kodeği, bit hızı ve tam boyutu; MP3 / M4A müzik indirme.
-- SponsorBlock, beğenmeme sayısı, resim içinde resim, uyku zamanlayıcısı, temalar.
+- **Reklamsız izleme**, arka planda ve kilit ekranında çalma (önceki/sonraki düğmeleriyle).
+- **Türkçe başlıklar**, altyazılar (Türkçe yoksa YouTube'un otomatik çevirisi) ve dublajlı videolarda seslendirme dili.
+- **Abonelikler:** yüzlerce abonelikte bile hızlı akış, kanal gönderileri, sıralama, sabitleme, zil ile yeni video bildirimi.
+- **İndirme:** kalite seçimi, MP3 / M4A, yalnızca bir bölümü indirme, sponsorları çıkararak indirme, kapağı videoya gömme.
+- SponsorBlock, beğenmeme sayısı, resim içinde resim, uyku zamanlayıcısı, Shorts, yorumlar ve yanıtlar.
+
+---
+
+## iPhone'a kurulum (TrollStore ile)
+
+NATube App Store'da yok. En kolay ve **kalıcı** yol **TrollStore**'dur: bir kez kurulur, uygulamalar
+7 günde bir yenilenmez, Apple kimliği gerekmez.
+
+TrollStore şu iOS sürümlerinde çalışır: **iOS 14.0 – 16.6.1** ve **iOS 17.0**. (iOS 16.7 ve üstü,
+17.0.1 ve üstü desteklenmez; o sürümlerde aşağıdaki "AltStore / SideStore / Sideloadly" yöntemini kullanın.)
+
+> Örnek: **iPhone SE (2020) – iOS 16.1.2** TrollStore ile kurulabilir. NATube iOS 16.0 ve üstünde çalışır.
+
+### 1. TrollStore'u kur (bir kez)
+
+iPhone SE 2020 (A13 işlemci, arm64e) ve iOS 15.0 – 16.6.1 için en kolay yöntem **TrollInstallerX**:
+
+1. Bilgisayara **Sideloadly**'yi kur: <https://sideloadly.io>
+2. **TrollInstallerX** dosyasını indir: <https://github.com/alfiecg24/TrollInstallerX/releases> (en son `TrollInstallerX.ipa`)
+3. iPhone'u kabloyla bilgisayara bağla, Sideloadly'yi aç, `TrollInstallerX.ipa` dosyasını sürükle, kendi Apple
+   kimliğini yaz ve **Start**'a bas.
+4. iPhone'da **Ayarlar → Genel → VPN ve Cihaz Yönetimi** → kendi Apple kimliğin → **Güven**.
+   (iOS 16'da ilk kez yapıyorsan **Ayarlar → Gizlilik ve Güvenlik → Geliştirici Modu**'nu açman ve telefonu
+   yeniden başlatman istenebilir.)
+5. **TrollInstallerX**'i aç ve **Install TrollStore**'a dokun. Kalıcılık (persistence) için bir sistem uygulaması
+   seçmeni isterse **İpuçları (Tips)** uygulamasını seç.
+6. Bitince ana ekranda **TrollStore** simgesi çıkar. Açılmazsa İpuçları uygulamasını açıp **Install TrollStore**'a dokun.
+
+Ayrıntılı ve resimli resmî rehber: <https://ios.cfw.guide/installing-trollstore/>
+(Bazı arm64e cihazlarda bilgisayarsız yöntem de vardır: Safari'den **TrollHelperOTA** — rehberde anlatılıyor.)
+
+### 2. NATube'u kur
+
+1. iPhone'da Safari ile [Sürümler](../../releases/latest) sayfasını aç ve **`NATube-x.y.z.ipa`** dosyasına dokunarak indir.
+2. İndirme bitince **Paylaş** düğmesine dokun → **TrollStore**'u seç → **Install**.
+   (Ya da **Dosyalar → İndirilenler**'de `.ipa` dosyasına uzun bas → **Paylaş → TrollStore**.)
+3. Ana ekranda **NATube** çıkar. Güncellemek için yeni `.ipa`'yı aynı şekilde TrollStore'a ver; veriler korunur.
+
+### Başka yol: AltStore / SideStore / Sideloadly
+
+TrollStore'u kuramıyorsan `.ipa`'yı **Sideloadly**, **AltStore** (<https://altstore.io>) ya da **SideStore** ile
+kendi Apple kimliğinle kurabilirsin. Ücretsiz Apple kimliğinde uygulama **7 günde bir yenilenmelidir**.
+
+### Sorun giderme
+
+- **"Unable to install" / "ldid" hatası:** TrollStore'u **Ayarlar → Update TrollStore** ile güncelle ve tekrar dene.
+- **Uygulama açılmıyor:** iOS sürümünün 16.0 veya üstü olduğundan emin ol (**Ayarlar → Genel → Hakkında**).
+- **Arka planda çalma:** NATube Ayarlar → Oynatma → "Arka planda çal" açık olmalı.
