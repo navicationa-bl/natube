@@ -6,17 +6,19 @@ Bu depo NATube'un sürümlerini ve otomatik güncelleme kanalını barındırır
 sürümleri buradan kendisi bulur (Ayarlar → Güncelleme).
 
 - **Android:** [Sürümler](../../releases/latest) sayfasındaki `NATube-x.y.z.apk` dosyasını indirip açın.
-- **iPhone:** aynı sayfadaki `NATube-x.y.z.ipa` dosyası. Kurulum aşağıda anlatılıyor.
+- **iPhone:** [1.7.0 sürüm sayfasındaki](../../releases/tag/v1.7.0) `NATube-1.7.0.ipa` dosyası (iPhone sürümü henüz 2.0'a güncellenmedi). Kurulum aşağıda anlatılıyor.
 
-## Özellikler
+## Özellikler (Android 2.0)
 
-- **İki mod:** Hesapsız mod (abonelikler, beğeniler, geçmiş yalnızca telefonda; hiçbir hesaba yazılmaz) ve
-  hesaplı mod (YouTube hesabınla giriş: kendi önerilerin, aboneliklerin, geçmişin, beğenilerin, listelerin).
-- **Reklamsız izleme**, arka planda ve kilit ekranında çalma (önceki/sonraki düğmeleriyle).
-- **Türkçe başlıklar**, altyazılar (Türkçe yoksa YouTube'un otomatik çevirisi) ve dublajlı videolarda seslendirme dili.
-- **Abonelikler:** yüzlerce abonelikte bile hızlı akış, kanal gönderileri, sıralama, sabitleme, zil ile yeni video bildirimi.
-- **İndirme:** kalite seçimi, MP3 / M4A, yalnızca bir bölümü indirme, sponsorları çıkararak indirme, kapağı videoya gömme.
-- SponsorBlock, beğenmeme sayısı, resim içinde resim, uyku zamanlayıcısı, Shorts, yorumlar ve yanıtlar.
+- **YouTube düzeni:** ana sayfa, Shorts, Abonelikler, Sen; koyu / açık / siyah tema.
+- **İki mod:** hesapsız (her şey telefonda, hiçbir hesaba yazılmaz) ve hesaplı (YouTube hesabınla: kendi önerilerin, aboneliklerin, geçmişin, listelerin).
+- **Reklamsız izleme:** arka planda ve kilit ekranında çalma (önceki/sonraki düğmeleriyle), resim içinde resim, uyku zamanlayıcısı.
+- **Türkçe izleme sayfası:** açıklama, yorumlar ve yanıtlar, bölümler, beğenmeme sayısı (Return YouTube Dislike), SponsorBlock.
+- **Oynatıcı:** uyarlanan otomatik kalite, iki kez dokunup sarma, basılı tutunca 2x, ilerleme çubuğunda önizleme kareleri, altyazı ve seslendirme dili.
+- **Shorts:** YouTube'un kendi Shorts akışı; kaydırınca bekleme yok.
+- **Abonelikler:** yüzlerce abonelikte bile anında akış, gönderiler, çipler, zil ile yeni video bildirimi.
+- **İndirme:** video ya da yalnızca ses, kalite + boyut, bölüm kırpma, sponsorları çıkarma, kapak gömme, altyazı.
+- **Taşıma:** NewPipe / Google Takeout aboneliklerini içe aktarma, tüm verileri yedekleme.
 
 ---
 
@@ -50,7 +52,7 @@ Ayrıntılı ve resimli resmî rehber: <https://ios.cfw.guide/installing-trollst
 
 ### 2. NATube'u kur
 
-1. iPhone'da Safari ile [Sürümler](../../releases/latest) sayfasını aç ve **`NATube-x.y.z.ipa`** dosyasına dokunarak indir.
+1. iPhone'da Safari ile [1.7.0 sürüm sayfasını](../../releases/tag/v1.7.0) aç ve **`NATube-1.7.0.ipa`** dosyasına dokunarak indir.
 2. İndirme bitince **Paylaş** düğmesine dokun → **TrollStore**'u seç → **Install**.
    (Ya da **Dosyalar → İndirilenler**'de `.ipa` dosyasına uzun bas → **Paylaş → TrollStore**.)
 3. Ana ekranda **NATube** çıkar. Güncellemek için yeni `.ipa`'yı aynı şekilde TrollStore'a ver; veriler korunur.
